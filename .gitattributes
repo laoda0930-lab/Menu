@@ -1,0 +1,22 @@
+* text=auto
+
+*.c text eol=lf
+*.h text eol=lf
+*.s text eol=lf
+*.ld text eol=lf
+*.cmake text eol=lf
+CMakeLists.txt text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.ioc text eol=lf
+*.mxproject text eol=lf
+*.gitignore text eol=lf
+*.gitattributes text eol=lf
+
+*.pdf binary
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.elf binary
+*.hex binary
+*.bin binary

@@ -1,0 +1,41 @@
+# Build outputs
+build/
+Debug/
+Release/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+*.lst
+*.o
+*.obj
+*.su
+*.d
+
+# STM32CubeMX / IDE scratch files
+mx.scratch/
+*.launch
+*.log
+
+# Local temporary files
+tmp/
+*.tmp
+*.bak
+*.orig
+
+# OS/editor noise
+Thumbs.db
+.DS_Store
+
+# Keep STM32CubeIDE metadata that helps reopen the project
+!.settings/
+!.settings/*.json
+
+# 图片 pdf
+*.pdf
+*.jpg
